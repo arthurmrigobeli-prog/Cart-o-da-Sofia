@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Iamaguti! 💜</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --lavender: #d1c4e9;
+            --lavender-light: #f3eafd;
+            --antique-pink: #d8a47f;
+            --rose-soft: #f4c2c2;
+            --text-dark: #4a4049;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, var(--lavender-light) 0%, #fdf6f7 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(138, 115, 142, 0.15);
+            text-align: center;
+            margin-top: 20px;
+            border: 1px solid rgba(209, 196, 233, 0.4);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: #5c4b60;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--antique-pink);
+            font-weight: 600;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .message-box {
+            background-color: #faf7fc;
+            padding: 25px;
+            border-radius: 16px;
+            border-left: 4px solid var(--lavender);
+            text-align: left;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 35px;
+            color: #554857;
+        }
+
+        .message-box p {
+            margin-bottom: 15px;
+        }
+
+        .message-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .reveal-btn {
+            background: linear-gradient(135deg, #b39ddb 0%, #d8a47f 100%);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(179, 157, 219, 0.4);
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        .reveal-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(179, 157, 219, 0.6);
+        }
+
+        .photo-gallery {
+            display: none;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        .photo-card {
+            background: var(--white);
+            padding: 8px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.03);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            color: #8c7b8e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Feliz Aniversário, Iamaguti!</h1>
+        <div class="subtitle">✨ Um dia especial para uma pessoa inesquecível ✨</div>
+
+        <div class="message-box">
+            <p>Amiga, hoje o dia é todo seu e eu não podia deixar de passar para te lembrar o quanto você é especial na minha vida.</p>
+            <p>Obrigada por todas as risadas, pelos conselhos, pelas parcerias e por ser essa pessoa maravilhosa que torna os meus dias muito mais leves e felizes.</p>
+            <p>Que este novo ciclo traga muitas realizações, amor, viagens, conquistas e tudo o que há de mais lindo no mundo. Você merece o universo!</p>
+        </div>
+
+        <button class="reveal-btn" id="revealBtn" onclick="revealSurprise()">Clique para abrir a surpresa 💌</button>
+
+        <div class="photo-gallery" id="photoGallery">
+            <div class="photo-card"><img src="fotos/memoria-01.jpg" alt="Nossa memória 1"></div>
+            <div class="photo-card"><img src="fotos/memoria-02.jpg" alt="Nossa memória 2"></div>
+            <div class="photo-card"><img src="fotos/memoria-03.jpg" alt="Nossa memória 3"></div>
+            <div class="photo-card"><img src="fotos/memoria-04.jpg" alt="Nossa memória 4"></div>
+            <div class="photo-card"><img src="fotos/memoria-05.jpg" alt="Nossa memória 5"></div>
+            <div class="photo-card"><img src="fotos/memoria-06.jpg" alt="Nossa memória 6"></div>
+            <div class="photo-card"><img src="fotos/memoria-07.jpg" alt="Nossa memória 7"></div>
+            <div class="photo-card"><img src="fotos/memoria-08.jpg" alt="Nossa memória 8"></div>
+            <div class="photo-card"><img src="fotos/memoria-09.jpg" alt="Nossa memória 9"></div>
+            <div class="photo-card"><img src="fotos/memoria-10.jpg" alt="Nossa memória 10"></div>
+        </div>
+    </div>
+
+    <footer>Feito com todo carinho para a Iamaguti 💜</footer>
+
+    <script>
+        function revealSurprise() {
+            const gallery = document.getElementById('photoGallery');
+            const btn = document.getElementById('revealBtn');
+            
+            gallery.style.display = 'grid';
+            btn.style.display = 'none';
+            
+            gallery.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
